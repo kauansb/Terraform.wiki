@@ -55,14 +55,6 @@ Terraform é uma ferramenta de infraestrutura como código (IaC) que permite def
     - `terraform apply`: Aplica as mudanças à infraestrutura.
     - `terraform destroy`: Remove a infraestrutura criada.
 
-## Uso Básico
-- Os arquivos Terraform usam a extensão `.tf`.
-- Defina os recursos e a infraestrutura em seus arquivos `.tf`.
-- Utilize `terraform init` para inicializar o projeto.
-- Utilize `terraform plan` para visualizar as alterações planejadas.
-- Utilize `terraform apply` para aplicar as alterações.
-- Utilize `terraform destroy` para destruir a infraestrutura.
-
 ## Referências
 - [Documentação oficial do Terraform](https://www.terraform.io/docs/index.html)
 - [Downloads do Terraform](https://www.terraform.io/downloads)
